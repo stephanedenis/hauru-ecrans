@@ -15,7 +15,7 @@
 | **Carte graphique** | AMD Radeon HD 7750 (Cape Verde PRO), `a1:00.0`, pilote `amdgpu` |
 | **Sortie primaire** | **DP-3** — Dell S3221QS, 3840×2160, EDID 697×392 mm, série `8P5W6N3` |
 | **Sortie 2** | **DP-2** — Dell E176FP, 1280×1024, EDID 338×270 mm, série `6418061644AS` |
-| **Sortie 3** | **DP-5** — E180HV, 1366×768, EDID 409×230 mm, série `Q3W0D0018500` |
+| **Sortie 3** | **DP-5** — E180HV (marque probable eMachines, non confirmée), 1366×768, EDID 409×230 mm, série `Q3W0D0018500` |
 | **Sorties libres** | DP-1, DP-4, DP-6 (`disconnected`) |
 | **Bureau** | 5206×2160 logiques (DP-3 à 0,0 ; DP-2 et DP-5 empilés à droite) |
 | **Carte X** | `card1` pour la Radeon ; `card0` et `card2` = Quadro sans écran |
@@ -33,7 +33,7 @@ Les trois moniteurs sont sur le bureau, à droite de la tour. Le S3221QS est le 
 | Sortie | Écran | Mode | Câble |
 |---|---|---|---|
 | DP-3 | Dell S3221QS | 3840×2160 @ 60 | DisplayPort direct |
-| DP-2 | Dell E176FP | 1280×1024 @ 60 | DP→VGA actif |
+| DP-2 | Dell E176FP | 1280×1024 @ 60 | DP→VGA actif (seule entrée du moniteur) |
 | DP-5 | E180HV | 1366×768 @ 60 | DP→VGA ou DP→DVI (à confirmer) |
 
 ## 3. Caractéristiques techniques
@@ -41,8 +41,8 @@ Les trois moniteurs sont sur le bureau, à droite de la tour. Le S3221QS est le 
 | Caractéristique | Valeur |
 |---|---|
 | **Dell S3221QS** | 31,5″ VA incurvé, 3840×2160, 60 Hz, FreeSync, 2× HDMI 2.0 + 1× DP 1.2 |
-| **Dell E176FP** | 17″ TN, 1280×1024 (5:4), 60 Hz, VGA + DVI-D, rétroéclairage CCFL |
-| **E180HV** | 18,5″ TN, 1366×768 (16:9), 60 Hz, entrées VGA/DVI selon modèle |
+| **Dell E176FP** | 17″ TN, 1280×1024 (5:4), 60 Hz, **VGA seul** (pas de DVI sur ce modèle), rétroéclairage CCFL |
+| **E180HV** | 18,5″ TN, 1366×768 (16:9), 60 Hz, entrée VGA (modèle eMachines probable) |
 | **Radeon HD 7750** | 2× mini-DP, 1× HDMI, 1× DVI sur ce modèle HIS ; 3 sorties actives ici |
 | **Adaptateur DP→VGA** | actif, identifié `subconnector: VGA` sur DP-2 |
 | **Configuration X** | `modesetting`/`amdgpu`, `SWcursor on`, `amdgpu.dc=-1` |
@@ -147,8 +147,8 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 | Référence | Usage | Fichier local |
 |---|---|---|
 | Guide utilisateur Dell S3221QS | branchements, OSD, spécifications | `dell-s3221qs-user-guide.pdf` |
-| Guide utilisateur Dell E176FP | branchements, modes, dépannage | `dell-e176fp-user-guide.pdf` |
-| Manuel E180HV | identification et modes | `e180hv-manual.pdf` |
+| Guide utilisateur Dell E176FP (archive HTML) | branchements, modes, dépannage | `dell-e176fp-user-guide-archive/index.htm` |
+| Identité de l'E180HV (EDID, marque) | identification, modes | `ema-e180hv-identite.md` |
 | Spécifications AMD Radeon HD 7750 | sorties, résolutions, consommation | `amd-radeon-hd-7750-specs.pdf` |
 
 ## 9. Journal des interventions
