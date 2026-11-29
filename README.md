@@ -2,7 +2,7 @@
 
 > **En une phrase.** Trois moniteurs pilotés par la Radeon HD 7750 : le Dell S3221QS en 4K sur DP-3, le Dell E176FP en 1280×1024 sur DP-2 et un E180HV en 1366×768 sur DP-5.
 
-**Fiche autonome** : tout ce qui est nécessaire pour identifier, diagnostiquer, remplacer et remettre en service ce composant de **Hauru** sans Internet. Dernière vérification : **2026-11-28** — openSUSE Tumbleweed (snapshot 20260919), noyau `7.2.6-1-default`.
+**Fiche autonome** : tout ce qui est nécessaire pour identifier, diagnostiquer, remplacer et remettre en service ce composant de **Hauru** sans Internet. Dernière vérification : **2026-11-29** — openSUSE Tumbleweed (snapshot 20260919), noyau `7.2.6-1-default`.
 
 > ⚠️ La liaison DisplayPort de cette machine est **fragile** : un flap d'un seul écran fait réappliquer tout le layout par KScreen et peut faire perdre à KWin son contexte OpenGL (bureau figé). Voir `2026-10-31-radeon-blocage-gpu-recidive/`.
 >
@@ -153,7 +153,7 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 
 ## 9. Journal des interventions
 
-## 2026-11-28 — création de la fiche
+## 2026-11-29 — création de la fiche
 
 - Trois sorties actives relevées : DP-3 (S3221QS 4K), DP-2 (E176FP), DP-5 (E180HV).
 - DP-4 est déconnecté depuis le flap du 31/10 ; DP-1 et DP-6 libres.
@@ -174,5 +174,5 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 > [`references/`](references/) avec leurs empreintes SHA-256 : si un lien
 > externe meurt, la copie locale reste la source de vérité.
 
-*Fiche générée le 2026-11-28 — toute modification manuelle doit être reportée dans
+*Fiche générée le 2026-11-29 — toute modification manuelle doit être reportée dans
 le générateur `scripts/hardware/cartes/` du dépôt parent.*
